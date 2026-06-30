@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# 环境变量
+.env
+
+# 向量数据库缓存
+vector_db/
+
+# node_modules（之前安装 markmap 留下的）
+node_modules/
+
+# 临时文件
+storage/
+!storage/  # 保留目录但不保留内容
+
+# 测试文件
+test_*.py
+check_*.py
+manual_import.py
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
